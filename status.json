@@ -1,14 +1,9 @@
 {
   "status": "up",
-  "last_checked": "2026-12-05T03:52:59Z",
-  "response_time_ms": 690,
+  "last_checked": "2026-12-05T12:41:37Z",
+  "response_time_ms": 672,
   "uptime_percentage": 100.0,
   "history": [
-    {
-      "timestamp": "2026-09-30T23:40:58Z",
-      "status": "up",
-      "response_time_ms": 981
-    },
     {
       "timestamp": "2026-10-01T02:24:10Z",
       "status": "up",
@@ -1443,6 +1438,11 @@
       "timestamp": "2026-12-05T03:52:59Z",
       "status": "up",
       "response_time_ms": 690
+    },
+    {
+      "timestamp": "2026-12-05T12:41:37Z",
+      "status": "up",
+      "response_time_ms": 672
     }
   ]
 }
